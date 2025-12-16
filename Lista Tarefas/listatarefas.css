@@ -1,0 +1,159 @@
+/* ESTILO DAS PÁGINAS */
+/* Geral */
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Helvetica;
+    box-sizing: border-box;
+    color: #2ea35b;
+}
+
+body {
+    background-color: #1b7c4c ;
+    background-position: center;
+    background-size: cover;
+}
+
+button {
+    background-color: #59e617;
+    color: #169c74;
+    border: 2px solid #089b93;
+    padding: .3rem .6rem;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s;
+}
+
+button:hover {
+   background-color: #04572d; 
+   color:#60da7e;
+}
+
+button:hover > i {
+   color: #74cf68; 
+}
+
+button i {
+  color: #02382f;  
+  font-weight: bold;
+  pointer-events: none;
+}
+
+input,
+select {
+    padding: 0.25rem 0.5rem;
+}
+
+.hide {
+    display: none;
+}
+
+/* Todo header*/
+.todo-container {
+    max-width: 450px;
+    margin: 3rem auto;
+    background-color: #94e998;
+    padding: 1.5rem;
+    border-radius: 15px;
+}
+
+.todo-container header {
+    text-align: center;
+    padding: 0 1rem 1rem;
+    border-bottom: 1px solid #72e681;
+}
+
+/* Todo Form*/
+#todo-form, 
+#edit-form {
+    padding: 1rem;
+    border-bottom: 1px solid #70e470;
+}
+
+#todo-form p,
+#edit-form p {
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.form-contral {
+   display: flex;
+}
+
+.form-contral input {
+    margin-right: .3rem;
+}
+
+#cancel-edit-btn {
+    margin-top: 1rem;
+}
+
+/* Todo toolbar */
+#toolbar {
+    padding: 1rem;
+    border-bottom: 1px solid #87ec87;
+    display: flex;
+}
+
+#toolbar h4 {
+    margin-bottom: .5rem;
+}
+
+#search {
+    border-right: 1px solid #69eb69;
+    padding-right: 1rem;
+    margin-right: 1rem;
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+}
+
+#serch form {
+    display: flex;
+}
+
+#search input {
+    width: 100%;
+    margin-right: 0.3rem;
+}
+
+#filter {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+}
+
+#fillter select {
+    flex: 1;
+}
+
+/* Todo List*/
+.todo {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #94e48d;
+    transition: .3s;
+}
+
+.todo h3 {
+    flex: 1;
+    font-size: 0.9rem;
+}
+
+.todo button {
+    margin-left: 0.4rem;
+}
+
+.done {
+    background-color: #076d3a;
+}
+.done h3 {
+    color: #3ace5f;
+    text-decoration: line-through;
+    font-style: italic;
+}
